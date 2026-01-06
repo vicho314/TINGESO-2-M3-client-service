@@ -1,0 +1,7 @@
+.idea/
+.vscode/
+target/
+*.jar
+*.log
+.env
+.DS_Store
